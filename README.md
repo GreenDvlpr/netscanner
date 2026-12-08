@@ -43,7 +43,7 @@ cd netscanner
 
 ## Kullanım
 
-Proje kök dizininden çalıştırın:
+Repo kök dizininden çalıştırın:
 
 ```bash
 # Varsayılan tarama (1-1024)
@@ -59,7 +59,7 @@ python -m netscanner.main -t example.com -p 1-65535 -w 300 --timeout 1.0
 python -m netscanner.main -t scanme.nmap.org -p 1-1024 -o results.json
 ```
 
-Alternatif (klasör içinden):
+Alternatif (paket klasörü içinden):
 
 ```bash
 cd netscanner
