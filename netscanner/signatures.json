@@ -1,0 +1,87 @@
+[
+  {
+    "service": "SSH",
+    "product": "OpenSSH",
+    "pattern": "SSH-[0-9.]+-OpenSSH_([a-zA-Z0-9._-]+)"
+  },
+  {
+    "service": "SSH",
+    "product": "SSH",
+    "pattern": "SSH-([0-9.]+)-([a-zA-Z0-9._-]+)"
+  },
+  {
+    "service": "FTP",
+    "product": "vsFTPd",
+    "pattern": "220[ -].*vsFTPd\\s+([0-9.]+)"
+  },
+  {
+    "service": "FTP",
+    "product": "ProFTPD",
+    "pattern": "220[ -].*ProFTPD\\s+([0-9.]+[a-zA-Z0-9._-]*)"
+  },
+  {
+    "service": "FTP",
+    "product": "FileZilla Server",
+    "pattern": "220[ -].*FileZilla Server\\s+(?:version\\s+)?([0-9.]+)"
+  },
+  {
+    "service": "SMTP",
+    "product": "Postfix",
+    "pattern": "220[ -].*?Postfix"
+  },
+  {
+    "service": "SMTP",
+    "product": "Exim",
+    "pattern": "220[ -].*?Exim\\s+([0-9.]+)"
+  },
+  {
+    "service": "SMTP",
+    "product": "Microsoft ESMTP",
+    "pattern": "220[ -].*Microsoft ESMTP MAIL Service.*Version:\\s*([0-9.]+)"
+  },
+  {
+    "service": "HTTP",
+    "product": "Nginx",
+    "pattern": "Server:\\s*nginx/([0-9.]+)"
+  },
+  {
+    "service": "HTTP",
+    "product": "Apache",
+    "pattern": "Server:\\s*Apache/([0-9.]+[^\\r\\n\\s]*)"
+  },
+  {
+    "service": "HTTP",
+    "product": "Microsoft-IIS",
+    "pattern": "Server:\\s*Microsoft-IIS/([0-9.]+)"
+  },
+  {
+    "service": "HTTP",
+    "product": "LiteSpeed",
+    "pattern": "Server:\\s*LiteSpeed/?([0-9.]*)"
+  },
+  {
+    "service": "MySQL",
+    "product": "MySQL",
+    "pattern": "([0-9]+\\.[0-9]+\\.[0-9]+[a-zA-Z0-9._-]*).*?mysql"
+  },
+  {
+    "service": "MySQL",
+    "product": "MariaDB",
+    "pattern": "([0-9]+\\.[0-9]+\\.[0-9]+[a-zA-Z0-9._-]*)-MariaDB"
+  },
+  {
+    "service": "Redis",
+    "product": "Redis",
+    "pattern": "redis_version:([0-9.]+)"
+  },
+  {
+    "service": "POP3",
+    "product": "Dovecot",
+    "pattern": "\\+OK.*Dovecot"
+  },
+  {
+    "service": "IMAP",
+    "product": "Dovecot",
+    "pattern": "\\* OK.*Dovecot"
+  }
+]
